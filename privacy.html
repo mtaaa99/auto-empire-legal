@@ -210,11 +210,11 @@
     <dl class="meta">
       <div>
         <dt data-tr="Yürürlük" data-en="Effective">Yürürlük</dt>
-        <dd>2026-11-25</dd>
+        <dd>2026-12-21</dd>
       </div>
       <div>
         <dt data-tr="Sürüm" data-en="Version">Sürüm</dt>
-        <dd>1.1</dd>
+        <dd>1.2</dd>
       </div>
       <div>
         <dt data-tr="Veri sorumlusu" data-en="Data controller">Veri sorumlusu</dt>
@@ -275,7 +275,7 @@
       <h3>Cihaz ve teknik</h3>
       <div class="fields">
         <div class="field"><div class="name">push_token</div><div class="why">Bildirim izni verdiyseniz cihazınızın bildirim adresi. İzni geri alırsanız silinir.</div></div>
-        <div class="field"><div class="name">reklam tanımlayıcısı</div><div class="why">Reklamları Google AdMob gösterir ve cihazınızın reklam kimliğini <b>doğrudan Google alır</b>; bize gelmez.</div></div>
+        <div class="field"><div class="name">reklam tanımlayıcısı</div><div class="why">Reklamları Unity Ads (LevelPlay) gösterir; 1.1 ve önceki sürümlerde Google AdMob. Cihazınızın reklam kimliğini <b>doğrudan bu reklam ağları alır</b>; bize gelmez.</div></div>
         <div class="field"><div class="name">purchase_events</div><div class="why">Satın alma kaydı: ürün, işlem numarası, tarih. Fatura ve iade takibi için gerekir.</div></div>
         <div class="field"><div class="name">sunucu günlükleri</div><div class="why">IP adresi ve istek zamanları; hata ayıklama ve kötüye kullanım tespiti için kısa süre tutulur.</div></div>
         <div class="field"><div class="name">kullanım kayıtları</div><div class="why">Uygulamanın açılışı (platform ve sürüm), açtığınız ekranlar ve oyundaki işlemleriniz (araç alma, satma, tamir, ekspertiz, pazarlık) ile zamanları. Oyunu geliştirmek için kullanırız: oyuncuların nerede zorlandığını ve neyin kullanılmadığını görmek. <b>Yalnızca kendi sunucumuzda</b> tutulur; üçüncü taraf bir analiz servisi kullanmayız, reklam için kullanmayız ve kimseyle paylaşmayız.</div></div>
@@ -287,7 +287,8 @@
     <section>
       <h2><span class="n">03</span> Verileri kimlerle paylaşıyoruz</h2>
       <ul>
-        <li><strong>Google AdMob</strong> — reklamları gösterir. Reklam kimliği ve cihaz bilgisi doğrudan Google'a gider. <a href="https://policies.google.com/technologies/partner-sites">Google'ın politikası</a>.</li>
+        <li><strong>Unity Ads (Unity LevelPlay)</strong> — 1.2 sürümünden itibaren reklamları gösterir. Reklam kimliği ve cihaz bilgisi doğrudan Unity'ye gider. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity'nin politikası</a>.</li>
+        <li><strong>Google AdMob</strong> — 1.1 ve önceki sürümlerde reklamları gösterir. Reklam kimliği ve cihaz bilgisi doğrudan Google'a gider. <a href="https://policies.google.com/technologies/partner-sites">Google'ın politikası</a>.</li>
         <li><strong>RevenueCat, Apple App Store, Google Play</strong> — satın almaları işler ve doğrular. Ödeme bilgilerinizi (kart vb.) biz hiç görmeyiz; onlar mağazada kalır.</li>
         <li><strong>Expo Push · Apple APNs · Google FCM</strong> — bildirimleri cihazınıza iletir.</li>
         <li><strong>Sunucu ve veritabanı sağlayıcımız</strong> — verileri barındırır.</li>
@@ -297,7 +298,7 @@
 
     <section>
       <h2><span class="n">04</span> Reklam onayı</h2>
-      <p>Avrupa Birliği, Birleşik Krallık ve bazı ABD eyaletlerinde oyun ilk açılışta Google'ın onay formunu gösterir. iOS'ta ayrıca Apple'ın izleme izni sorulur.</p>
+      <p>Kişiselleştirilmiş reklamı ilk açılışta kendi onay ekranımız sorar; cevabınızı Profil'den istediğiniz zaman değiştirebilirsiniz. iOS'ta ayrıca Apple'ın izleme izni sorulur. 1.1 ve önceki sürümlerde Avrupa Birliği, Birleşik Krallık ve bazı ABD eyaletlerinde Google'ın onay formu da gösterilir.</p>
       <p>İkisinden birine de "hayır" diyebilirsiniz: reklamlar kapanmaz ama <strong>kişiselleştirilmez</strong>. Kararınızı sonradan değiştirmek için <strong>Profil → Gizlilik tercihleri</strong> satırını kullanın (bu satır yalnızca yasanın gerektirdiği ülkelerde görünür). iOS'ta izleme iznini <em>Ayarlar → Gizlilik ve Güvenlik → İzleme</em> altından da yönetebilirsiniz.</p>
     </section>
 
@@ -382,7 +383,7 @@
       <h3>Device and technical</h3>
       <div class="fields">
         <div class="field"><div class="name">push_token</div><div class="why">Your device's notification address, if you allowed notifications. Removed when you turn them off.</div></div>
-        <div class="field"><div class="name">advertising identifier</div><div class="why">Ads are served by Google AdMob, which receives your device's advertising ID <b>directly</b>. It does not reach us.</div></div>
+        <div class="field"><div class="name">advertising identifier</div><div class="why">Ads are served by Unity Ads (LevelPlay); in version 1.1 and earlier, by Google AdMob. The ad network receives your device's advertising ID <b>directly</b>. It does not reach us.</div></div>
         <div class="field"><div class="name">purchase_events</div><div class="why">Purchase record: product, transaction id, date. Needed for receipts and refunds.</div></div>
         <div class="field"><div class="name">server logs</div><div class="why">IP address and request times, kept briefly for debugging and abuse detection.</div></div>
         <div class="field"><div class="name">usage records</div><div class="why">App opens (platform and version), the screens you open and your in-game actions (buying, selling, repairing, inspecting, haggling), with their times. We use them to improve the game: to see where players get stuck and what goes unused. They are kept <b>on our own server only</b>: no third-party analytics service, never used for advertising, never shared.</div></div>
@@ -394,7 +395,8 @@
     <section>
       <h2><span class="n">03</span> Who we share with</h2>
       <ul>
-        <li><strong>Google AdMob</strong> — serves the ads. Your advertising ID and device data go straight to Google. <a href="https://policies.google.com/technologies/partner-sites">Google's policy</a>.</li>
+        <li><strong>Unity Ads (Unity LevelPlay)</strong> — serves the ads from version 1.2. Your advertising ID and device data go straight to Unity. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's policy</a>.</li>
+        <li><strong>Google AdMob</strong> — serves the ads in version 1.1 and earlier. Your advertising ID and device data go straight to Google. <a href="https://policies.google.com/technologies/partner-sites">Google's policy</a>.</li>
         <li><strong>RevenueCat, Apple App Store, Google Play</strong> — process and verify purchases. We never see your payment details; those stay with the store.</li>
         <li><strong>Expo Push · Apple APNs · Google FCM</strong> — deliver notifications to your device.</li>
         <li><strong>Our server and database provider</strong> — hosts the data.</li>
@@ -404,7 +406,7 @@
 
     <section>
       <h2><span class="n">04</span> Ad consent</h2>
-      <p>In the EU, the UK and several US states the game shows Google's consent form on first launch. On iOS, Apple's tracking prompt follows it.</p>
+      <p>Our own consent screen asks about personalised ads on first launch, and you can change your answer in Profile at any time. On iOS, Apple's tracking prompt follows it. In version 1.1 and earlier, Google's consent form is also shown in the EU, the UK and several US states.</p>
       <p>You can decline either one: ads do not stop, they simply stop being <strong>personalised</strong>. To change your mind later use <strong>Profile → Privacy choices</strong> (that row appears only where the law requires it). On iOS you can also manage tracking under <em>Settings → Privacy &amp; Security → Tracking</em>.</p>
     </section>
 
